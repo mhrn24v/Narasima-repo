@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Er. Narasima Maharana | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar / Header Area -->
+        <header class="sidebar">
+            <div class="profile-section">
+                <div class="avatar-placeholder">
+                    <span style="font-size: 2.5rem; font-weight: 700;">NM</span>
+                </div>
+                <h1>Er. Narasima Maharana</h1>
+                <p class="subtitle">Electronics & Telecommunication</p>
+                <div class="contact-info">
+                    <p><i class="fa-solid fa-phone"></i> +91 8926031321</p>
+                    <p><i class="fa-solid fa-envelope"></i> narasimamaharana2024@gmail.com</p>
+                    <p><i class="fa-solid fa-map-pin"></i> Odisha, India</p>
+                </div>
+                <div class="social-links">
+                    <a href="mailto:narasimamaharana2024@gmail.com" class="social-btn" title="Email Me"><i
+                            class="fa-solid fa-envelope"></i></a>
+                    <a href="#" class="social-btn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Grid Area -->
+        <main class="bento-grid">
+
+            <!-- Objective Card -->
+            <div class="card objective-card">
+                <h2><i class="fa-solid fa-bullseye"></i> Objective</h2>
+                <p>Highly motivated Electronics and Telecommunication Engineering graduate with a strong foundation in
+                    wireless communication, digital signal processing, microprocessors, and computer networks. Seeking
+                    an entry-level position to apply theoretical knowledge and develop practical skills in a dynamic
+                    engineering team.</p>
+            </div>
+
+            <!-- Education Card -->
+            <div class="card education-card">
+                <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+                <ul class="timeline">
+                    <li>
+                        <span class="date">2023 - 2027</span>
+                        <h3>B.Tech in Electronics & Telecomm.</h3>
+                        <p>BPUT, Odisha</p>
+                    </li>
+                    <li>
+                        <span class="date">2020 - 2022</span>
+                        <h3>12th Science (64%)</h3>
+                        <p>Binayak Acharya H S School, Berhampur</p>
+                    </li>
+                    <li>
+                        <span class="date">2020</span>
+                        <h3>10th High School (60%)</h3>
+                        <p>Sri Kasibiswanath Bidyapeetha, Sunapur</p>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Skills Card -->
+            <div class="card skills-card">
+                <h2><i class="fa-solid fa-microchip"></i> Technical Skills</h2>
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>C/C++</span>
+                    <span>IoT & Cloud</span>
+                    <span>Arduino Platform</span>
+                    <span>Raspberry Pi</span>
+                    <span>Tinkercad</span>
+                    <span>Google AI Studio</span>
+                    <span>MS Office</span>
+                    <span>Excel</span>
+                </div>
+            </div>
+
+            <!-- Certifications Card -->
+            <div class="card projects-card">
+                <h2><i class="fa-solid fa-certificate"></i> Certifications & Training</h2>
+                <ul class="list-check">
+                    <li>Recent Trends in Underwater Robotics <span class="sub-text">(Parala Maharaja Engineering
+                            School)</span></li>
+                    <li>Internet of Things & Cloud</li>
+                    <li>Arduino platform & C programming</li>
+                    <li>Interfacing with Raspberry Pi</li>
+                </ul>
+            </div>
+
+            <!-- Highlights Card -->
+            <div class="card stats-card">
+                <div class="stat-item">
+                    <i class="fa-solid fa-language icon-stat"></i>
+                    <h3>English</h3>
+                    <p>Professional</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-code icon-stat"></i>
+                    <h3>C++</h3>
+                    <p>Proficient</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-robot icon-stat"></i>
+                    <h3>Robotics</h3>
+                    <p>Specialization</p>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-container">
+        <!-- Minimized Toggle Button -->
+        <button id="chatbot-toggle" class="chatbot-toggle">
+            <i class="fa-solid fa-robot"></i>
+            <span class="pulse-ring"></span>
+        </button>
+
+        <!-- Chat Window -->
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <div class="header-info">
+                    <i class="fa-solid fa-robot"></i>
+                    <span>Portfolio AI</span>
+                </div>
+                <button id="chat-close" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    Hi! I'm Narasima's AI Assistant. Ask me anything about his skills, projects, or experience! 🚀
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Ask a question..." autocomplete="off">
+                <button id="chat-send"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
